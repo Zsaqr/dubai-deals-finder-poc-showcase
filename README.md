@@ -49,6 +49,16 @@ This project was built to solve that by creating a unified workflow that:
 
 ---
 
+## My Contributions
+
+I was the sole developer of Dubai Deals Finder. I designed and built the full workflow, from collecting offers across multiple sources to publishing approved deals on a public website.
+
+- **Offer extraction:** I built a Python pipeline that uses an LLM to extract offer details from websites, social posts, and news articles. I normalized the results, handled duplicate offers, and integrated Google Places to enrich venue records.
+- **Human review:** I built the dashboard that lets reviewers compare each offer with its source and supporting screenshots before approving it.
+- **Publishing:** I implemented the JSON export and built the static website that turns approved offers into browsable deal and venue pages.
+
+---
+
 ## High-Level Workflow
 
 ```text
