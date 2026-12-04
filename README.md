@@ -19,6 +19,10 @@ The system collects raw content from:
 
 Then it transforms that raw content into structured offer candidates, sends them to a human review dashboard, and publishes approved offers into a static public-facing website.
 
+![Approved offers displayed as cards on the public deals page](docs/review-dashboard.png)
+
+*Visitors can browse approved offers and see the venue, category, and source on each card.*
+
 ### From Two Sources to One Offer
 
 This example uses a fictional venue and offer.
@@ -94,6 +98,10 @@ Reviewers can inspect:
 - screenshots / evidence
 - enrichment details
 - approval status
+
+![Offer review dashboard showing source links, evidence images, and approval checkboxes](docs/deals-page.png)
+
+*Reviewers can check the extracted details against the source and any available screenshots before approving an offer for publication.*
 
 ### Approval and export
 
