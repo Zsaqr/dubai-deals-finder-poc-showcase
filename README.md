@@ -223,8 +223,4 @@ It does not contain the private production implementation.
 
 ## Collaboration / Contact
 
-This public repository is intended as a showcase.
-
-For access, collaboration, enhancements, custom implementations, or technical discussion, please contact me directly.
-
-GitHub: @Zsaqr
+For freelance projects involving data extraction, deduplication, or publishing workflows, [contact me on LinkedIn](https://www.linkedin.com/in/ziadmuhammedsaqr/).
