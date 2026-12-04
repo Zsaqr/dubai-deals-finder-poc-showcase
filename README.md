@@ -19,6 +19,17 @@ The system collects raw content from:
 
 Then it transforms that raw content into structured offer candidates, sends them to a human review dashboard, and publishes approved offers into a static public-facing website.
 
+### From Two Sources to One Offer
+
+This example uses a fictional venue and offer.
+
+| Stage | Illustrative example |
+| --- | --- |
+| Website listing | “Friday lunch at Example Café — AED 79 per person.” |
+| Social post | “Join us this Friday for our AED 79 lunch at Example Café.” |
+| Review queue | One lunch offer for AED 79 per person, with both sources available for the reviewer to check. |
+| After approval | The offer is included once in the JSON export and appears on the public deals page. |
+
 ---
 
 ## What Problem It Solves
@@ -46,92 +57,73 @@ Review dashboard for human approval
 Approved offers export
         ↓
 Static public website publishing
-Core Capabilities
-Multi-source collection
+```
+
+## Core Capabilities
+
+### Multi-source collection
 
 The pipeline aggregates content from:
 
-venue/brand websites
+- venue/brand websites
+- social media posts
+- news and editorial pages
+- Google Maps / Google Places enrichment
 
-social media posts
-
-news and editorial pages
-
-Google Maps / Google Places enrichment
-
-Structured offer extraction
+### Structured offer extraction
 
 Raw content is transformed into structured offer candidates such as:
 
-title
+- title
+- summary
+- venue
+- source
+- offer type
+- validity window
+- confidence score
+- evidence images / screenshots
 
-summary
-
-venue
-
-source
-
-offer type
-
-validity window
-
-confidence score
-
-evidence images / screenshots
-
-Human review layer
+### Human review layer
 
 A dedicated internal review dashboard allows manual validation before publishing.
 
 Reviewers can inspect:
 
-extracted offers
+- extracted offers
+- venue association
+- screenshots / evidence
+- enrichment details
+- approval status
 
-venue association
-
-screenshots / evidence
-
-enrichment details
-
-approval status
-
-Approval and export
+### Approval and export
 
 Approved offers can be exported into structured JSON outputs for downstream publishing.
 
-Static public publishing
+### Static public publishing
 
 Approved data is published into static pages including:
 
-homepage
+- homepage
+- deals listing
+- deal detail pages
+- venue pages
+- category pages
+- search page
 
-deals listing
-
-deal detail pages
-
-venue pages
-
-category pages
-
-search page
-
-Google Maps enrichment
+### Google Maps enrichment
 
 The pipeline enriches venues/offers with Google-derived metadata such as:
 
-address
+- address
+- phone
+- map link
+- rating
+- review count
+- price range
 
-phone
+## Example Data Flow
 
-map link
-
-rating
-
-review count
-
-price range
-
-Example Data Flow
+```text
 Websites / Social / News / Google Maps
                 ↓
          Raw collected content
@@ -145,94 +137,73 @@ Websites / Social / News / Google Maps
              Human approval
                 ↓
       Approved JSON + public website
-Public-Facing Output
+```
+
+## Public-Facing Output
 
 The published static experience can include:
 
-deals list pages
-
-venue detail pages
-
-deal detail pages
-
-category views
-
-search experience
+- deals list pages
+- venue detail pages
+- deal detail pages
+- category views
+- search experience
 
 This enables a simple browsable front-end for approved offers without requiring a dynamic backend.
 
-Key Design Principles
+## Key Design Principles
 
-multi-source ingestion
+- multi-source ingestion
+- structured extraction from unstructured content
+- human-in-the-loop validation
+- static publishing for simplicity and speed
+- modular pipeline stages
+- enrichment-first presentation for better context
 
-structured extraction from unstructured content
-
-human-in-the-loop validation
-
-static publishing for simplicity and speed
-
-modular pipeline stages
-
-enrichment-first presentation for better context
-
-Tech Stack
+## Tech Stack
 
 High-level stack used in this project:
 
-Python
+- Python
+- HTML / static site generation
+- JSON outputs
+- Google Maps / Places enrichment
+- LLM-assisted extraction workflow
 
-HTML / static site generation
-
-JSON outputs
-
-Google Maps / Places enrichment
-
-LLM-assisted extraction workflow
-
-Current Scope
+## Current Scope
 
 This public repository reflects the current project scope at a high level.
 
 Included in scope:
 
-websites
+- websites
+- social sources
+- news/article sources
+- Google Maps enrichment
+- review dashboard workflow
+- approved export flow
+- public static publishing flow
 
-social sources
-
-news/article sources
-
-Google Maps enrichment
-
-review dashboard workflow
-
-approved export flow
-
-public static publishing flow
-
-Repository Purpose
+## Repository Purpose
 
 This repository exists as a public showcase of the product idea, workflow, and system design.
 
 It is intended to demonstrate:
 
-the problem being solved
-
-the end-to-end pipeline
-
-the architecture and workflow
-
-the review/publishing model
+- the problem being solved
+- the end-to-end pipeline
+- the architecture and workflow
+- the review/publishing model
 
 It does not contain the private production implementation.
 
-Screenshots / Visuals
-Review Dashboard
+## Screenshots / Visuals
 
-Public Deals Page
+- Review Dashboard
+- Public Deals Page
+- Public Site Overview
 
-Public Site Overview
-
-Collaboration / Contact
+## Collaboration / Contact
 
 This public repository is intended as a showcase.
 
